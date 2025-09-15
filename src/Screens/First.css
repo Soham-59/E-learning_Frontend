@@ -1,0 +1,175 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+body{
+    position: relative;
+}
+#container{
+    position: absolute;
+}
+#img_container{
+    z-index: -1;
+    width: 80vw;
+    height: 60vh;
+    background-image: url("https://img-c.udemycdn.com/notices/web_carousel_slide/image/ae8f3f42-d23f-4e99-b5fe-91e62bc85ba8.png");
+    background-repeat: no-repeat;
+    background-size: cover;
+    justify-self: center;
+    position: relative;
+    /* left: 100px; */
+}
+
+#text_box{
+    position: absolute;
+    /* top: -300px; */
+    top: 100px;
+    left: 200px;
+    width: 30vw;
+    background-color: white;
+    padding: 4vh 2vw;
+    
+}
+#link_box{
+    display: flex;
+    gap: 2vw;
+}
+.course_links{
+    text-decoration: none;
+    color: grey;
+}
+.course_links:hover{
+    color: black;
+    border-bottom: 4px solid black;
+}
+#h2_2{
+    margin-top: 5vh;
+    margin-left: 8vw;
+    font-size: 34px;
+
+}
+#p_1{
+    margin-top: 5vh;
+    margin-left: 8vw;
+}
+#link_box{
+    margin-top: 5vh;
+    margin-left: 8vw;
+}
+
+/* cards css ** */
+/* parent div */
+#card_div{
+    width: 100vw;
+    padding: 5vh 0px;
+    background-color: whitesmoke;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+#card_box{
+    width: 20vw;
+    background-color: white;
+    border:1px solid grey;
+    border-radius: 10px;
+    padding-bottom: 4vh;
+}
+#c_image{
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+}
+#c_name{
+    
+}
+.user_course_name{
+    /* font-size: 14px; */
+    margin-top: 10px;
+    padding: 0px 10px;
+}
+
+#author{
+    font-size: 14px;
+    margin-top: 10px;
+    padding: 0px 20px;
+
+}
+#rating_div{
+    font-weight: 600;
+    color: rgb(154, 104, 10);
+    font-size: 14px;
+    margin-top: 10px;
+    padding: 0px 20px;
+    display: flex;
+    gap: 3px;
+    align-items: center;
+    
+}
+#price{
+    font-weight: 700;
+    margin-top: 10px;
+    padding: 0px 20px;
+}
+#btn_premium,#add_to_cart{
+    width: 13vw;
+    font-size: 14px;
+    font-weight: 700;
+    margin-top: 10px;
+    padding: 5px 20px;
+    margin-left: 20px;
+    background-color:rgb(18, 80, 197);
+    
+    color: white;
+    border: 1px solid #4B0082 ;
+    border-radius: 5px;
+}
+#my_swipper{
+    display: flex;
+    justify-content: space-around;
+}
+.course_info{
+    display: none;
+    width: 22vw;
+    height: 70vh;
+    padding: 20px 20px;
+    background-color: whitesmoke;
+    border: 1px solid black;
+    z-index: 9999;
+    /* transition: transform 0.3s ease-in-out; */
+    box-shadow: 5px 10px 30px 8px gray;
+    
+    
+}
+
+.course_div{
+    width: 30vw;
+}
+#swipper_slide_component{
+    z-index: -100;
+}
+#cart_count{
+    position: absolute;
+    top: 16px;
+    right: 246px;
+    background-color: rgb(255, 255, 255);
+    padding: 2px;
+    clip-path: circle();
+    font-weight: 700;
+    font-size: 14px;
+    /* box-shadow: 2px 2px 2px 2px black; */
+}
+#add_to_cart{
+    width:13vw;
+    background-color:rgb(23, 90, 215);
+    color:'white';
+}
+  
+#add_to_cart:hover{
+    transition: all 1s;
+background-color: white;
+color: black;
+}
+#btn_premium:hover{
+    transition: all 1s;
+background-color: white;
+color: black;
+}

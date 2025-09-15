@@ -1,0 +1,53 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+.p_1{
+    margin-top: 5vh;
+    /* background-color: yellow; */
+    justify-self: center;
+    color: gray;
+    font-size: 18px;
+    font-weight: 600;
+    margin-bottom: 5vh;
+
+}
+.ul_logos{
+    margin-top: 5vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 6vw;
+    margin-bottom: 5vh;
+}
+.cards_parent{
+    background-color: whitesmoke;
+    display: flex;
+    justify-content: center;
+    gap: 6vw;
+    padding: 2vh 2vw;
+}
+/* particluatr dialogue box */
+.card_1{
+    background-color: white;
+    display: flex;
+    gap: 30px;
+    /* background-color: yellow; */
+    padding: 4vh 4vw;
+    border:2px solid rgb(142, 5, 180);
+    border-radius: 10px;
+    border-left-width: 0.7vw;
+    margin-bottom: 3vh;
+}
+.card_1:hover{
+    background-color: rgba(128, 128, 128, 0.173);
+}
+.plan_btn{
+    margin-left: 10px;
+    background-color: white;
+    border-style: none;
+    color: rgb(142, 5, 180);
+    padding: 2px 4px;
+    border:1px solid rgb(142, 5, 180);
+
+}

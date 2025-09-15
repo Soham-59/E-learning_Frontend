@@ -1,0 +1,93 @@
+*{
+    margin:0px;
+    padding: 0px;
+}
+#form_box{
+    padding: 2vh 2vw;
+    background-color: white;
+    width: 35vw;
+    display: flex;
+    flex-direction: column;
+    gap: 3vh;
+    justify-self: center;
+    box-shadow: 2px 5px 14px 2px gray;
+      
+}
+
+#form{
+    font-size: 20px;
+    /* background-color: aqua; */
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+#heading{
+    text-align: center;
+    background-color: rgb(39, 111, 246);
+    color: white;
+    width: 30vw;
+    align-self: center;
+    border-bottom-left-radius: 20px;
+    border-top-right-radius: 20px;
+    padding: 5px;
+}
+#heading:hover{
+    background-color: rgb(66, 129, 245);
+
+}
+#email,#username{
+    
+    width: 30vw;
+    height: 2.5vh;
+    background-color: whitesmoke;
+    border-top-style: none;
+    border-left-style: none;
+    border-right-style: none;
+    font-size: 16px;
+
+
+}
+#password{
+    font-size: 16px;
+    width: 30vw;
+    height: 2.5vh;
+    background-color: whitesmoke;
+    border-top-style: none;
+    border-left-style: none;
+    border-right-style: none;
+
+}
+#btn_register{
+    margin-top: 10px;
+    font-size: 20px;
+    padding: 10px;
+    width: 8vw;
+    background-color: rgb(39, 111, 246);
+    color: white;
+    font-weight: 600;
+    border-style: none;
+    border: 1px solid  rgb(39, 111, 246);
+    border-radius: 10px;
+    align-self: center;
+}
+#btn_register:hover{
+    transition: all 1s;
+    background-color:white;
+    color: black;
+}
+#email_error,#password_error,#username_error{
+color: red;
+/* background-color: rgb(238, 238, 238); */
+width: 20vw;
+padding: 0px 5px;
+font-size: 15px;
+margin-top: 2px;
+}
+#hyper_link_register{
+    font-size: 15px;
+    color: rgb(29, 82, 179);
+}
+#hyper_link_register:hover{
+    color: rgb(39, 111, 246);
+
+}
